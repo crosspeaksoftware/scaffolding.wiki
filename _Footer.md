@@ -1,0 +1,1 @@
+Scaffolding is developed by [Hall Internet Marketing](http://www.hallme.com).
