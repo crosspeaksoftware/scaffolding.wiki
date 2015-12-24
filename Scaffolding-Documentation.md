@@ -5,7 +5,7 @@
 3. Retina (serve high res images to retina displays) - http://imulus.github.io/retinajs/
 4. Magnific Popup (modal windows) - http://dimsemenov.com/plugins/magnific-popup/
 5. Select2 (cross browser select inputs) - https://select2.github.io/
-6. Gravity Form Styles
+6. Gravity Forms Styles - http://www.gravityforms.com/
 
 ### Fonts
 
