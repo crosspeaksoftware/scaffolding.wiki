@@ -1,7 +1,7 @@
 ### Features
 
 1. Magnific Popup (modal windows) - http://dimsemenov.com/plugins/magnific-popup/
-2. Chosen Js (cross browser select inputs) - http://harvesthq.github.io/chosen/
+2. Select2 (cross browser select inputs) - https://select2.github.io/
 
 ### Fonts
 
